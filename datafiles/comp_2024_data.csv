@@ -1,0 +1,11 @@
+﻿Sample.Name,ct,Run.Date,Experiment,Strain,Replicate,Type,Distance,Sample.Date,Primer
+335,32.4107,10/15/24,Comp2425,Mix,3,stem,0,7/26/24,dox
+335,32.9069,10/15/24,Comp2425,Mix,3,stem,0,7/26/24,dox
+335,29.5524,10/15/24,Comp2425,Mix,3,stem,0,7/26/24,tra
+335,29.3396,10/15/24,Comp2425,Mix,3,stem,0,7/26/24,tra
+402,34.6513,10/16/24,Comp2425,Mix,6,stem,0,7/26/24,dox
+402,34.2909,10/16/24,Comp2425,Mix,6,stem,0,7/26/24,dox
+402,33.1339,10/16/24,Comp2425,Mix,6,stem,0,7/26/24,tra
+402,33.9247,10/16/24,Comp2425,Mix,6,stem,0,7/26/24,tra
+334,28.4067,10/15/24,Comp2425,Mix,10,stem,30,7/26/24,tra
+334,28.2522,10/15/24,Comp2425,Mix,10,stem,30,7/26/24,tra
